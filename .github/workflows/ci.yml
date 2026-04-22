@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run validate:examples
+      - run: npm test
+        env:
+          DREAMER_TIER: T0_pure_text
+      - name: Golden scene snapshot
+        run: npm run snapshot:check
+      - name: Browser preview (Vite build)
+        run: npm run preview:build
+      - name: Demo one-frame (non-TTY)
+        run: npm run demo:smoke
+        env:
+          DREAMER_TIER: T0_pure_text
