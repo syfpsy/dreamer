@@ -1,0 +1,43 @@
+{
+  "name": "dreamer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Dreamer companion — docs, contracts, and Shell runtime stubs",
+  "bin": {
+    "dreamer": "./bin/dreamer.mjs"
+  },
+  "scripts": {
+    "demo": "tsx src/shell/run-demo.ts",
+    "demo:smoke": "tsx src/shell/run-demo.ts",
+    "snapshot": "tsx src/shell/dump-snapshot.ts --pretty",
+    "snapshot:emit": "cross-env COMPANION_SEED=dreamer-golden-ci DREAMER_TIER=T0_pure_text tsx src/shell/dump-snapshot.ts --pretty --out=examples/golden-scene-standby.json",
+    "snapshot:check": "cross-env COMPANION_SEED=dreamer-golden-ci DREAMER_TIER=T0_pure_text tsx src/shell/check-golden-snapshot.ts",
+    "test": "tsx --test src/shell/smoke.test.ts src/shell/animation-scheduler.test.ts src/shell/portrait-compose.test.ts src/shell/load-dotenv.test.ts src/shell/demo-session.test.ts src/mind/promotion.test.ts src/mind/model-provider.test.ts src/mind/command-route.test.ts src/mind/demo-commands-reset.test.ts src/memory/persist-demo.test.ts",
+    "typecheck": "tsc --noEmit",
+    "validate:examples": "node tools/validate-examples.mjs",
+    "verify": "npm run typecheck && npm run test && npm run validate:examples",
+    "preview:api": "tsx src/preview/preview-server.ts",
+    "preview:vite": "vite --config web/vite.config.ts",
+    "preview:build": "vite build --config web/vite.config.ts",
+    "build": "npm run preview:build",
+    "preview": "concurrently -k -n api,web -c cyan,magenta \"npm run preview:api\" \"npm run preview:vite\""
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@vercel/node": "^5.5.16",
+    "@types/node": "^22.14.0",
+    "ajv": "^8.18.0",
+    "ajv-formats": "^3.0.1",
+    "concurrently": "^9.2.1",
+    "cross-env": "^10.1.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vite": "^8.0.9"
+  },
+  "dependencies": {
+    "yaml": "^2.7.1"
+  }
+}

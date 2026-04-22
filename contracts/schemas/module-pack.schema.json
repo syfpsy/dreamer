@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dreamer.dev/schemas/module-pack.schema.json",
+  "title": "ModulePackManifest",
+  "type": "object",
+  "required": ["id", "version", "dreamer"],
+  "properties": {
+    "id": { "type": "string" },
+    "version": { "type": "string" },
+    "label": { "type": "string" },
+    "dreamer": {
+      "type": "object",
+      "required": ["contracts_version"],
+      "properties": {
+        "contracts_version": { "type": "string" }
+      }
+    },
+    "depends_on": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "commands": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "handler_key"],
+        "properties": {
+          "id": { "type": "string" },
+          "domain": { "type": "string" },
+          "syntax_help": { "type": "string" },
+          "handler_key": { "type": "string" },
+          "modes_allowed": { "type": "array", "items": { "type": "string" } },
+          "ritual": { "type": "boolean" },
+          "permissions": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "artifact_types": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["type_id"],
+        "properties": {
+          "type_id": { "type": "string" },
+          "default_slot": { "type": "string" },
+          "rarity_default": { "type": "string" }
+        }
+      }
+    },
+    "panels": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "region": { "type": "string" }
+        }
+      }
+    },
+    "permissions": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "contributions": {
+      "type": "object",
+      "description": "Optional procedural / shell contributions (paths or ids)",
+      "additionalProperties": true,
+      "properties": {
+        "ambient_modules": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "distortion_presets": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "companion_entities": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "simulation_modules": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Flow-field, cellular, swarm, etc.—registered by id"
+        },
+        "border_behaviors": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "mode_overlays": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "artifact_renderers": {
+          "type": "object",
+          "additionalProperties": { "type": "string" },
+          "description": "artifact type_id → renderer hook key"
+        }
+      }
+    }
+  }
+}

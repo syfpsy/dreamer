@@ -1,0 +1,7 @@
+{
+  "kind": "dream_veil",
+  "budget_ms": 420,
+  "region": { "line_start": 2, "line_end": 4, "col_start": 0, "col_end": 40 },
+  "intensity": 0.35,
+  "cause": "dream"
+}

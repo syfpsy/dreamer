@@ -1,0 +1,26 @@
+# Named distortion presets — reference transmission-distortion.schema.json
+dreamer:
+  contracts_version: "0.1.0"
+
+# One-line ritual pulses (Industrial Ghost). Keys match DistortionEventKey in code.
+transmission_one_liners:
+  pinRelicBound: "phase slip · relic bound to shell"
+  dreamEnter: "ghost envelope · dream channel"
+  resetWipe: "industrial wipe · session zeroed"
+
+presets:
+  dream_veil_soft:
+    kind: "dream_veil"
+    budget_ms: 420
+    intensity_max: 0.35
+    cause: "dream"
+  memory_resurface_ghost:
+    kind: "ghost_line"
+    budget_ms: 280
+    intensity_max: 0.25
+    cause: "memory_resurface"
+  unlock_fold:
+    kind: "fold"
+    budget_ms: 360
+    intensity_max: 0.4
+    cause: "unlock"

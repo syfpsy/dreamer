@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dreamer.dev/schemas/demo-export-bundle.schema.json",
+  "title": "DemoExportBundle",
+  "type": "object",
+  "required": [
+    "bundle_version",
+    "dreamer",
+    "exported_at",
+    "profile",
+    "memory",
+    "artifacts"
+  ],
+  "additionalProperties": true,
+  "properties": {
+    "bundle_version": { "const": "0.1.0" },
+    "dreamer": {
+      "type": "object",
+      "required": ["contracts_version"],
+      "properties": {
+        "contracts_version": { "type": "string" }
+      }
+    },
+    "exported_at": { "type": "string", "format": "date-time" },
+    "profile": { "type": "object" },
+    "memory": { "type": "object" },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["type", "count"],
+        "properties": {
+          "type": { "type": "string" },
+          "count": { "type": "integer", "minimum": 0 }
+        }
+      }
+    },
+    "dream_journal": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

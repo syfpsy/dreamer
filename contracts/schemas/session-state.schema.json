@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dreamer.dev/schemas/session-state.schema.json",
+  "title": "SessionState",
+  "type": "object",
+  "required": ["session_id", "mode", "started_at"],
+  "properties": {
+    "session_id": { "type": "string" },
+    "profile_id": { "type": "string" },
+    "mode": { "type": "string" },
+    "started_at": { "type": "string", "format": "date-time" },
+    "portrait_snapshot_ref": { "type": "string" },
+    "active_project_id": { "type": ["string", "null"] },
+    "metadata": { "type": "object", "additionalProperties": true }
+  }
+}

@@ -1,0 +1,14 @@
+# Core artifact types — extend in module packs; bind to portrait slots in implementation.
+types:
+  - id: relic.first_pin
+    label: "First Pin"
+    narrative: "A memory was pinned into continuity."
+    default_visual:
+      glyph: "◆"
+      layer: symbolic_event
+  - id: scar.soft_strain
+    label: "Soft Strain"
+    narrative: "A readable mark after load or error recovery."
+    default_visual:
+      glyph: "†"
+      layer: symbolic_event

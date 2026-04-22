@@ -1,0 +1,13 @@
+{
+  "version": "0.1.0",
+  "rows": 8,
+  "cols": 24,
+  "tier": "T0_pure_text",
+  "cells": [
+    { "r": 0, "c": 0, "ch": ".", "family": "soft_signal" },
+    { "r": 0, "c": 1, "ch": " ", "family": "neutral" },
+    { "r": 2, "c": 4, "ch": "#", "family": "structural", "weight": 0.9 },
+    { "r": 2, "c": 5, "ch": "-", "family": "structural", "weight": 0.9 }
+  ],
+  "dirty_regions": [{ "r0": 0, "c0": 0, "r1": 2, "c1": 23 }]
+}

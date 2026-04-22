@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dreamer.dev/schemas/memory-operation.schema.json",
+  "title": "MemoryOperation",
+  "type": "object",
+  "required": ["op", "target_category"],
+  "properties": {
+    "op": {
+      "type": "string",
+      "enum": ["upsert", "delete", "pin", "unpin", "tombstone"]
+    },
+    "target_category": { "type": "string" },
+    "record": {
+      "type": "object",
+      "description": "Payload for upsert; align fields with memory-record.schema.json"
+    },
+    "record_id": { "type": "string" },
+    "reason": { "type": "string" },
+    "provenance": {
+      "type": "object",
+      "properties": {
+        "model": { "type": "string" },
+        "prompt_hash": { "type": "string" }
+      }
+    }
+  }
+}

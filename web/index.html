@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en" data-theme="sacred_machine">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dreamer · browser preview</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <div class="chrome">
+      <header class="bar">
+        <span class="title">DREAMER</span>
+        <span class="sub">shell preview · Sacred Machine</span>
+      </header>
+      <div class="toolbar">
+        <label class="pill"
+          >mode
+          <select id="mode">
+            <option value="standby">standby</option>
+            <option value="listening">listening</option>
+            <option value="thinking">thinking</option>
+            <option value="dreaming">dreaming</option>
+          </select>
+        </label>
+        <button type="button" id="tab" class="btn" title="Same as empty line + Tab">tab cycle</button>
+        <button type="button" id="dream" class="btn" title="Same as empty line + d">dream</button>
+        <button type="button" id="pause" class="btn">pause</button>
+        <label class="pill" id="themeWrap" title="Chrome palette (CSS data-theme)"
+          >theme
+          <select id="theme">
+            <option value="sacred_machine">Sacred Machine</option>
+            <option value="industrial_ghost">Industrial Ghost</option>
+            <option value="dream_organism">Dream Organism</option>
+          </select>
+        </label>
+        <label class="pill" id="tierWrap" hidden title="Requires API DREAMER_ALLOW_TIER_OVERRIDE=1"
+          >tier
+          <select id="tier">
+            <option value="T0_pure_text">T0</option>
+            <option value="T1_rich_unicode">T1</option>
+            <option value="T2_hybrid_graphics">T2</option>
+          </select>
+        </label>
+        <a
+          class="btn link"
+          id="exportLink"
+          href="/api/export"
+          download="dreamer-export.json"
+          >export JSON</a
+        >
+        <button type="button" id="reset" class="btn danger" title="Clear memory, tape, dream journal, mode">reset</button>
+        <div class="meta-col">
+          <div id="meta-human" class="meta-human" aria-live="polite"></div>
+          <details class="meta-raw-wrap" id="metaDetails">
+            <summary class="meta-summary">raw meta (dev)</summary>
+            <pre id="meta" class="meta"></pre>
+          </details>
+        </div>
+      </div>
+      <div id="tape" class="tape" aria-label="session tape"></div>
+      <div id="dreamTail" class="dream-tail" hidden aria-label="dream journal tail"></div>
+      <form id="send" class="cmdbar" autocomplete="off">
+        <label class="sr-only" for="line">Command or text</label>
+        <input
+          id="line"
+          name="line"
+          type="text"
+          placeholder="/help · /ask … · plain text → memory · empty: Tab / D / Q"
+          spellcheck="false"
+        />
+        <button type="button" id="ask" class="btn" title="POST /api/ask — same as /ask line">
+          ask
+        </button>
+        <button type="submit" class="btn primary">send</button>
+      </form>
+      <pre id="grid" class="grid" aria-label="terminal grid"></pre>
+      <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+      <p class="hint">
+        Same Mind + Memory as <code>npm run demo</code> — <code>/help</code>, <code>/ask</code>, <code>/journal</code>, <code>/pin …</code>, plain text, or <strong>ask</strong> for <code>POST /api/ask</code>. Dev:
+        <code>npm run preview</code> (API + Vite). Prod: <code>npm run preview:build</code> then
+        <code>npm run preview:api</code>.
+      </p>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

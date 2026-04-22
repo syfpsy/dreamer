@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dreamer.dev/schemas/transmission-distortion.schema.json",
+  "title": "TransmissionDistortion",
+  "type": "object",
+  "required": ["kind", "budget_ms"],
+  "properties": {
+    "kind": {
+      "type": "string",
+      "enum": ["phase_slip", "ghost_line", "fold", "breath_warp", "dream_veil"]
+    },
+    "budget_ms": { "type": "integer", "minimum": 0 },
+    "region": {
+      "type": "object",
+      "properties": {
+        "line_start": { "type": "integer" },
+        "line_end": { "type": "integer" },
+        "col_start": { "type": "integer" },
+        "col_end": { "type": "integer" }
+      }
+    },
+    "intensity": { "type": "number", "minimum": 0, "maximum": 1 },
+    "cause": {
+      "type": "string",
+      "enum": ["dream", "memory_resurface", "unlock", "error_class", "ritual", "manual"]
+    }
+  }
+}

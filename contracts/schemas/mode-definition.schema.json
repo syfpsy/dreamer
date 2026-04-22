@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dreamer.dev/schemas/mode-definition.schema.json",
+  "title": "ModeDefinition",
+  "type": "object",
+  "required": ["id", "label"],
+  "properties": {
+    "id": { "type": "string" },
+    "label": { "type": "string" },
+    "description": { "type": "string" },
+    "command_allow": {
+      "type": "object",
+      "additionalProperties": { "type": "string", "enum": ["full", "limited", "hidden"] }
+    },
+    "portrait": {
+      "type": "object",
+      "properties": {
+        "ambient_weight": { "type": "number", "minimum": 0, "maximum": 1 },
+        "dense_weight": { "type": "number", "minimum": 0, "maximum": 1 },
+        "overlay_variant": { "type": "string" }
+      }
+    },
+    "mind": {
+      "type": "object",
+      "properties": {
+        "memory_extraction": { "type": "string", "enum": ["off", "conservative", "normal", "aggressive"] },
+        "tool_policy": { "type": "string", "enum": ["deny", "ask", "allow_safe"] }
+      }
+    }
+  }
+}

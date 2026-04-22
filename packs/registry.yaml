@@ -1,0 +1,14 @@
+# Pack index — duplicate of config/packs.registry.yaml for discoverability; keep aligned.
+version: "0.1.0"
+portrait_packs:
+  core.sacred-chassis:
+    path: "packs/core/portrait-pack"
+    default: true
+module_packs:
+  core.baseline:
+    path: "packs/core/module-pack-baseline"
+    default: true
+themes:
+  sacred_machine:
+    path: "packs/core/themes/sacred-machine.base.yaml"
+    default: true

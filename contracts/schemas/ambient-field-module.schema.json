@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dreamer.dev/schemas/ambient-field-module.schema.json",
+  "title": "AmbientFieldModule",
+  "type": "object",
+  "required": ["id", "kind", "dreamer"],
+  "properties": {
+    "id": { "type": "string" },
+    "dreamer": {
+      "type": "object",
+      "required": ["contracts_version"],
+      "properties": {
+        "contracts_version": { "type": "string" }
+      }
+    },
+    "kind": {
+      "type": "string",
+      "enum": ["flow_field", "cellular", "swarm", "ticks", "dust", "custom"]
+    },
+    "regions_allowed": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "density_max": {
+      "type": "object",
+      "additionalProperties": { "type": "number", "minimum": 0, "maximum": 1 }
+    },
+    "glyph_family": {
+      "type": "string",
+      "enum": [
+        "structural",
+        "soft_signal",
+        "dense_pressure",
+        "decay",
+        "symbolic",
+        "neutral"
+      ]
+    },
+    "simulation": { "type": "object", "additionalProperties": true }
+  }
+}

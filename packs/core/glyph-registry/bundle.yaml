@@ -1,0 +1,47 @@
+# GlyphLanguageRegistry data — validate against contracts/schemas/glyph-registry-bundle.schema.json
+id: "dreamer.glyph-registry.core"
+dreamer:
+  contracts_version: "0.1.0"
+tiers:
+  T0_pure_text:
+    structural:
+      primary: ["|", "-", "+", ".", ":", "#"]
+      alternates: ["/", "\\", "="]
+      fallback: "."
+    soft_signal:
+      primary: [".", "'", "`", ",", ":"]
+      alternates: ["~", "-"]
+      fallback: "."
+    dense_pressure:
+      primary: ["#", "%", "*", "+", "@"]
+      alternates: ["=", "x"]
+      fallback: "#"
+    decay:
+      primary: ["~", "^", "'", "\\"]
+      alternates: [",", "."]
+      fallback: "~"
+    symbolic:
+      primary: ["*", "+", "o", "x"]
+      alternates: ["!", "?", "|"]
+      fallback: "*"
+  T1_rich_unicode:
+    structural:
+      primary: ["│", "─", "┌", "┐", "└", "┘", "║", "═"]
+      alternates: ["╱", "╲", "╳"]
+      fallback: "│"
+    soft_signal:
+      primary: ["·", "˙", "°", "‧", "｡"]
+      alternates: ["∘", "○"]
+      fallback: "·"
+    dense_pressure:
+      primary: ["▓", "▒", "░", "#", "※"]
+      alternates: ["◆", "◇"]
+      fallback: "▒"
+    decay:
+      primary: ["～", "˜", "⁘", "⁙"]
+      alternates: ["'", ","]
+      fallback: "～"
+    symbolic:
+      primary: ["◆", "◇", "✧", "✦", "†", "※"]
+      alternates: ["◎", "⊕"]
+      fallback: "◆"

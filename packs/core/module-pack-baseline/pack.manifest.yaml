@@ -1,0 +1,80 @@
+# Module pack — validate against contracts/schemas/module-pack.schema.json
+id: "dreamer.module.baseline"
+version: "0.1.0"
+label: "Baseline shell + memory rituals"
+dreamer:
+  contracts_version: "0.1.0"
+
+depends_on: []
+
+permissions:
+  - "memory:read"
+  - "memory:write:propose"
+
+commands:
+  - id: "help.root"
+    domain: "help"
+    syntax_help: "/help"
+    handler_key: "mind.handlers.showHelp"
+    modes_allowed:
+      - standby
+      - listening
+      - thinking
+      - building
+      - researching
+      - dreaming
+      - recovering
+      - focused
+    ritual: false
+
+  - id: "memory.recent"
+    domain: "memory"
+    syntax_help: "/memory recent"
+    handler_key: "mind.handlers.memoryRecent"
+    modes_allowed:
+      - standby
+      - listening
+      - building
+      - researching
+      - recovering
+      - focused
+    ritual: false
+
+  - id: "soul.status"
+    domain: "soul"
+    syntax_help: "/soul status"
+    handler_key: "mind.handlers.soulStatus"
+    modes_allowed:
+      - standby
+      - listening
+      - thinking
+      - building
+      - researching
+      - dreaming
+      - recovering
+      - focused
+    ritual: true
+
+artifact_types:
+  - type_id: "relic.first_pin"
+    default_slot: "relic.a"
+    rarity_default: "uncommon"
+
+panels:
+  - id: "recent_memory"
+    region: "side"
+
+contributions:
+  ambient_modules:
+    - "packs/core/procedural/ambient-modules/drift_soft.yaml"
+  distortion_presets:
+    - "packs/core/procedural/distortion-presets/baseline.yaml"
+  companion_entities:
+    - "packs/core/procedural/companion-entities/archive_shard.yaml"
+  simulation_modules:
+    - "packs/core/procedural/simulations/cellular_repair_stub.yaml"
+    - "packs/core/procedural/simulations/swarm_mote_stub.yaml"
+  border_behaviors: []
+  mode_overlays: []
+  artifact_renderers:
+    "relic.first_pin": "shell.renderers.relicSigil"

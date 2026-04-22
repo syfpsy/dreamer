@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dreamer.dev/schemas/scene-snapshot.schema.json",
+  "title": "SceneSnapshot",
+  "description": "Serializable scene state for debugging, golden tests, or export—not a pixel buffer.",
+  "type": "object",
+  "required": ["version", "rows", "cols", "cells"],
+  "properties": {
+    "version": { "type": "string" },
+    "rows": { "type": "integer", "minimum": 1 },
+    "cols": { "type": "integer", "minimum": 1 },
+    "tier": { "type": "string" },
+    "cells": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["r", "c", "ch"],
+        "properties": {
+          "r": { "type": "integer", "minimum": 0 },
+          "c": { "type": "integer", "minimum": 0 },
+          "ch": { "type": "string" },
+          "fg": { "type": "string" },
+          "bg": { "type": "string" },
+          "family": {
+            "type": "string",
+            "enum": [
+              "structural",
+              "soft_signal",
+              "dense_pressure",
+              "decay",
+              "symbolic",
+              "text_ui",
+              "neutral"
+            ]
+          },
+          "weight": { "type": "number", "minimum": 0, "maximum": 1 }
+        }
+      }
+    },
+    "dirty_regions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "r0": { "type": "integer" },
+          "c0": { "type": "integer" },
+          "r1": { "type": "integer" },
+          "c1": { "type": "integer" }
+        }
+      }
+    }
+  }
+}

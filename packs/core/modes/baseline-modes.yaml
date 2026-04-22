@@ -1,0 +1,115 @@
+# Mode definitions — each object aligns with contracts/schemas/mode-definition.schema.json
+modes:
+  - id: standby
+    label: "Standby"
+    description: "Idle presence; ambient field dominant."
+    command_allow:
+      send: full
+      dream: limited
+      ledger: hidden
+    portrait:
+      ambient_weight: 0.35
+      dense_weight: 0.05
+      overlay_variant: "veil.soft"
+    mind:
+      memory_extraction: conservative
+      tool_policy: ask
+
+  - id: listening
+    label: "Listening"
+    description: "Active attention; soft signal emphasis."
+    command_allow:
+      send: full
+      dream: limited
+    portrait:
+      ambient_weight: 0.28
+      dense_weight: 0.08
+      overlay_variant: "veil.listen"
+    mind:
+      memory_extraction: normal
+      tool_policy: ask
+
+  - id: thinking
+    label: "Thinking"
+    description: "Internal processing; dense glyphs near core."
+    command_allow:
+      send: limited
+      memory.search: limited
+    portrait:
+      ambient_weight: 0.15
+      dense_weight: 0.45
+      overlay_variant: "core.pressure"
+    mind:
+      memory_extraction: conservative
+      tool_policy: ask
+
+  - id: building
+    label: "Building"
+    description: "Execution and tools; clear status language."
+    command_allow:
+      send: full
+      ledger: limited
+    portrait:
+      ambient_weight: 0.2
+      dense_weight: 0.35
+      overlay_variant: "work.grid"
+    mind:
+      memory_extraction: normal
+      tool_policy: allow_safe
+
+  - id: researching
+    label: "Researching"
+    description: "Long-horizon exploration; citation-oriented proposals."
+    command_allow:
+      send: full
+      memory.search: full
+    portrait:
+      ambient_weight: 0.18
+      dense_weight: 0.38
+      overlay_variant: "scan.slow"
+    mind:
+      memory_extraction: aggressive
+      tool_policy: allow_safe
+
+  - id: dreaming
+    label: "Dreaming"
+    description: "Controlled liminal state; symbolic overlay."
+    command_allow:
+      dream: full
+      send: limited
+      ledger: hidden
+    portrait:
+      ambient_weight: 0.3
+      dense_weight: 0.1
+      overlay_variant: "dream.veil"
+    mind:
+      memory_extraction: conservative
+      tool_policy: deny
+
+  - id: recovering
+    label: "Recovering"
+    description: "After strain; reduced scope; healing copy."
+    command_allow:
+      send: limited
+      soul: limited
+    portrait:
+      ambient_weight: 0.22
+      dense_weight: 0.15
+      overlay_variant: "decay.repair"
+    mind:
+      memory_extraction: off
+      tool_policy: ask
+
+  - id: focused
+    label: "Focused"
+    description: "Debug / deep work; expanded ledger access."
+    command_allow:
+      send: full
+      ledger: full
+    portrait:
+      ambient_weight: 0.12
+      dense_weight: 0.25
+      overlay_variant: "debug.lattice"
+    mind:
+      memory_extraction: normal
+      tool_policy: allow_safe

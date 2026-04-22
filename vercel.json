@@ -1,0 +1,17 @@
+{
+  "buildCommand": "npm run preview:build",
+  "outputDirectory": "web/dist",
+  "installCommand": "npm install",
+  "framework": null,
+  "rewrites": [
+    {
+      "source": "/((?!api/).*)",
+      "destination": "/index.html"
+    }
+  ],
+  "functions": {
+    "api/[[...path]].ts": {
+      "maxDuration": 30
+    }
+  }
+}

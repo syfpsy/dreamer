@@ -1,0 +1,72 @@
+# Portrait part pack — validate against contracts/schemas/portrait-pack.schema.json
+id: "dreamer.portrait.core.sacred-chassis"
+version: "0.1.0"
+label: "Sacred Chassis (baseline)"
+dreamer:
+  contracts_version: "0.1.0"
+
+animation_personality:
+  breath_rate_hz: 0.12
+  eye_flicker_per_minute_max: 3
+  glitch_budget_per_hour: 2
+
+procedural:
+  mutation_policy: strict
+  identity_seed_bindings:
+    breath: "dreamer.portrait.breath_contour"
+    ambient: "dreamer.ambient.drift_soft"
+
+palette:
+  default:
+    signal: "#7EB8C4"
+    structural: "#3A3D42"
+
+slots:
+  chassis:
+    layer: silhouette
+    glyph_family: structural
+    default_variant: "closed"
+    fallback: "closed"
+    procedural_behavior_refs:
+      - "dreamer.portrait.breath_contour"
+    variants:
+      closed:
+        frames:
+          - [" ┌───────◇───────┐ "]
+          - [" ║  SIGNAL CORE  ║ "]
+          - [" ╚═══════════════╝ "]
+  head:
+    layer: identity
+    glyph_family: structural
+    default_variant: "calm"
+    variants:
+      calm:
+        frames:
+          - ["      ╭───╮      "]
+          - ["      │ ○ ○ │      "]
+          - ["      ╰───╯      "]
+  eyes:
+    layer: micro_motion
+    glyph_family: soft_signal
+    default_variant: "low"
+    mutation_zones:
+      - id: "aperture"
+        max_intensity: 0.35
+        allowed_modes: [listening, thinking, dreaming]
+    variants:
+      low:
+        frames:
+          - ["       ·   ·       "]
+          - ["       ‥   ‥       "]
+      listen:
+        frames:
+          - ["       ○   ○       "]
+          - ["       ‥   ‥       "]
+  core:
+    layer: identity
+    default_variant: "ember"
+    variants:
+      ember:
+        frames:
+          - ["        ┊┊┊        "]
+          - ["        ◆◇◆        "]

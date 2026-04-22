@@ -1,0 +1,16 @@
+# Portrait micro-motion behavior — example binding keys for portrait packs
+id: "dreamer.portrait.breath_contour"
+dreamer:
+  contracts_version: "0.1.0"
+targets:
+  slots: ["chassis", "head"]
+glyph_families: ["structural", "soft_signal"]
+motion:
+  class: "breath"
+  amplitude_cells_max: 1
+  period_ms_min: 3200
+  period_ms_max: 5200
+  phase_noise: "low"
+constraints:
+  never_modify_slots: ["eyes"]
+notes: "Eyes use separate flicker behavior; keeps center calmer than edge per motion hierarchy."

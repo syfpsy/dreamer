@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dreamer.dev/schemas/artifact.schema.json",
+  "title": "Artifact",
+  "type": "object",
+  "required": ["id", "type", "created_at", "label"],
+  "properties": {
+    "id": { "type": "string" },
+    "type": { "type": "string" },
+    "label": { "type": "string" },
+    "created_at": { "type": "string", "format": "date-time" },
+    "source_memory_ids": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "rarity": {
+      "type": "string",
+      "enum": ["common", "uncommon", "rare", "mythic"]
+    },
+    "visual": {
+      "type": "object",
+      "properties": {
+        "slot": { "type": "string" },
+        "layer": { "type": "string" },
+        "glyph_token": { "type": "string" },
+        "orbit_key": { "type": "string" }
+      }
+    },
+    "metadata": { "type": "object", "additionalProperties": true }
+  }
+}

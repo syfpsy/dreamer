@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dreamer.dev/schemas/command-definition.schema.json",
+  "title": "CommandDefinition",
+  "type": "object",
+  "required": ["id", "handler_key"],
+  "properties": {
+    "id": { "type": "string" },
+    "domain": { "type": "string" },
+    "syntax_help": { "type": "string" },
+    "handler_key": { "type": "string" },
+    "modes_allowed": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "ritual": { "type": "boolean" },
+    "permissions": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

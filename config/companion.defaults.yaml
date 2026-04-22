@@ -1,0 +1,22 @@
+# Default companion configuration — validate against contracts/schemas/companion-config.schema.json
+dreamer:
+  contracts_version: "0.1.0"
+
+identity:
+  seed_ref: "env:COMPANION_SEED"
+  display_name: "Dreamer"
+
+packs:
+  portrait:
+    - "packs/core/portrait-pack"
+  modules:
+    - "packs/core/module-pack-baseline"
+  theme: "packs/core/themes/sacred-machine.base.yaml"
+
+shell:
+  ambient_density: 0.22
+  motion_budget: 0.35
+  log_max_lines: 400
+  glyph_registry: "packs/core/glyph-registry/bundle.yaml"
+  target_fps_cap: 12
+  promotion_policy: "config/promotion-policy.example.yaml"

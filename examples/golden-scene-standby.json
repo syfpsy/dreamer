@@ -1,0 +1,505 @@
+{
+  "version": "0.1.0",
+  "rows": 24,
+  "cols": 80,
+  "tier": "T0_pure_text",
+  "cells": [
+    {
+      "r": 2,
+      "c": 3,
+      "ch": "┌",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 2,
+      "c": 4,
+      "ch": "─",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 2,
+      "c": 5,
+      "ch": "─",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 2,
+      "c": 6,
+      "ch": "─",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 2,
+      "c": 7,
+      "ch": "─",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 2,
+      "c": 8,
+      "ch": "─",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 2,
+      "c": 9,
+      "ch": "─",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 2,
+      "c": 10,
+      "ch": "─",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 2,
+      "c": 11,
+      "ch": "◇",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 2,
+      "c": 12,
+      "ch": "─",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 2,
+      "c": 13,
+      "ch": "─",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 2,
+      "c": 14,
+      "ch": "─",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 2,
+      "c": 15,
+      "ch": "─",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 2,
+      "c": 16,
+      "ch": "─",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 2,
+      "c": 17,
+      "ch": "─",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 2,
+      "c": 18,
+      "ch": "─",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 2,
+      "c": 19,
+      "ch": "┐",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 3,
+      "c": 3,
+      "ch": "║",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 3,
+      "c": 6,
+      "ch": "S",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 3,
+      "c": 7,
+      "ch": "I",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 3,
+      "c": 8,
+      "ch": "G",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 3,
+      "c": 9,
+      "ch": "N",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 3,
+      "c": 10,
+      "ch": "A",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 3,
+      "c": 11,
+      "ch": "L",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 3,
+      "c": 13,
+      "ch": "C",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 3,
+      "c": 14,
+      "ch": "O",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 3,
+      "c": 15,
+      "ch": "R",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 3,
+      "c": 16,
+      "ch": "E",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 3,
+      "c": 19,
+      "ch": "║",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 4,
+      "c": 3,
+      "ch": "╚",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 4,
+      "c": 4,
+      "ch": "═",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 4,
+      "c": 5,
+      "ch": "═",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 4,
+      "c": 6,
+      "ch": "═",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 4,
+      "c": 7,
+      "ch": "═",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 4,
+      "c": 8,
+      "ch": "═",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 4,
+      "c": 9,
+      "ch": "═",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 4,
+      "c": 10,
+      "ch": "═",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 4,
+      "c": 11,
+      "ch": "═",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 4,
+      "c": 12,
+      "ch": "═",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 4,
+      "c": 13,
+      "ch": "═",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 4,
+      "c": 14,
+      "ch": "═",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 4,
+      "c": 15,
+      "ch": "═",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 4,
+      "c": 16,
+      "ch": "═",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 4,
+      "c": 17,
+      "ch": "═",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 4,
+      "c": 18,
+      "ch": "═",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 4,
+      "c": 19,
+      "ch": "╝",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 4,
+      "c": 47,
+      "ch": ".",
+      "family": "soft_signal",
+      "weight": 0.4
+    },
+    {
+      "r": 5,
+      "c": 8,
+      "ch": "╭",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 5,
+      "c": 9,
+      "ch": "─",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 5,
+      "c": 10,
+      "ch": "─",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 5,
+      "c": 11,
+      "ch": "─",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 5,
+      "c": 12,
+      "ch": "╮",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 6,
+      "c": 8,
+      "ch": "│",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 6,
+      "c": 10,
+      "ch": "○",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 6,
+      "c": 12,
+      "ch": "○",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 6,
+      "c": 14,
+      "ch": "│",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 7,
+      "c": 8,
+      "ch": "╰",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 7,
+      "c": 9,
+      "ch": "─",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 7,
+      "c": 10,
+      "ch": "─",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 7,
+      "c": 11,
+      "ch": "─",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 7,
+      "c": 12,
+      "ch": "╯",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 8,
+      "c": 9,
+      "ch": "·",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 8,
+      "c": 13,
+      "ch": "·",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 9,
+      "c": 9,
+      "ch": "‥",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 9,
+      "c": 13,
+      "ch": "‥",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 10,
+      "c": 10,
+      "ch": "┊",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 10,
+      "c": 11,
+      "ch": "┊",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 10,
+      "c": 12,
+      "ch": "┊",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 11,
+      "c": 10,
+      "ch": "◆",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 11,
+      "c": 11,
+      "ch": "◇",
+      "family": "structural",
+      "weight": 0.95
+    },
+    {
+      "r": 11,
+      "c": 12,
+      "ch": "◆",
+      "family": "structural",
+      "weight": 0.95
+    }
+  ]
+}

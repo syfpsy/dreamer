@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dreamer.dev/schemas/companion-config.schema.json",
+  "title": "CompanionConfig",
+  "type": "object",
+  "additionalProperties": true,
+  "required": ["dreamer", "identity"],
+  "properties": {
+    "dreamer": {
+      "type": "object",
+      "required": ["contracts_version"],
+      "properties": {
+        "contracts_version": {
+          "type": "string",
+          "description": "Semver of contracts this config targets."
+        }
+      }
+    },
+    "identity": {
+      "type": "object",
+      "required": ["seed_ref"],
+      "properties": {
+        "seed_ref": {
+          "type": "string",
+          "description": "Opaque reference to seed material (hash or vault id)."
+        },
+        "display_name": { "type": "string" }
+      }
+    },
+    "packs": {
+      "type": "object",
+      "properties": {
+        "portrait": { "type": "array", "items": { "type": "string" } },
+        "modules": { "type": "array", "items": { "type": "string" } },
+        "theme": { "type": "string" }
+      }
+    },
+    "shell": {
+      "type": "object",
+      "properties": {
+        "ambient_density": { "type": "number", "minimum": 0, "maximum": 1 },
+        "motion_budget": { "type": "number", "minimum": 0, "maximum": 1 },
+        "log_max_lines": { "type": "integer", "minimum": 1 },
+        "glyph_registry": {
+          "type": "string",
+          "description": "Path to glyph-registry bundle (YAML/JSON) for GlyphLanguageRegistry"
+        },
+        "capability_assume": {
+          "type": "string",
+          "description": "Dev override only; omit in production",
+          "enum": ["T0_pure_text", "T1_rich_unicode", "T2_hybrid_graphics"]
+        },
+        "target_fps_cap": { "type": "number", "minimum": 1, "maximum": 60 },
+        "promotion_policy": {
+          "type": "string",
+          "description": "Optional path to memory→symbol promotion rules YAML"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dreamer.dev/schemas/capability-profile.schema.json",
+  "title": "CapabilityProfile",
+  "type": "object",
+  "required": ["tier"],
+  "properties": {
+    "tier": {
+      "type": "string",
+      "enum": ["T0_pure_text", "T1_rich_unicode", "T2_hybrid_graphics"]
+    },
+    "color_depth": {
+      "type": "string",
+      "enum": ["none", "ansi_16", "ansi_256", "truecolor"]
+    },
+    "unicode_level": {
+      "type": "string",
+      "enum": ["ascii", "common_bmp", "wide"]
+    },
+    "graphics_protocols": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "cell_width_px": { "type": "integer", "minimum": 1 },
+    "cell_height_px": { "type": "integer", "minimum": 1 },
+    "max_full_redraw_hz": { "type": "number" }
+  }
+}

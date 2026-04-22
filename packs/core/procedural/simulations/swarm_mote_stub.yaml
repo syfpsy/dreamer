@@ -1,0 +1,13 @@
+# Swarm-lite — tiny motes / archive fragments (companion-adjacent ambient)
+id: "dreamer.sim.swarm_mote_stub"
+dreamer:
+  contracts_version: "0.1.0"
+kind: "swarm"
+regions_allowed:
+  - empty_field
+glyph_family: "symbolic"
+simulation:
+  particle_count_max: 6
+  attractors: ["portrait.core", "panel.memory_edge"]
+  step_noise: "low"
+notes: "Pair with companion entities or relic orbit; cap particles globally."

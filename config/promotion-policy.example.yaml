@@ -1,0 +1,29 @@
+# Example memory → symbolic promotion rules — NOT authoritative alone; MemoryToSymbolMapper + user consent.
+# Tune per product policy; keep inspectable and exportable.
+dreamer:
+  contracts_version: "0.1.0"
+version: "0.1.0"
+
+rules:
+  - id: "pin_to_relic"
+    when:
+      memory_category: "long_term_personal"
+      pinned: true
+      min_confidence: 0.75
+    emit_artifact_type: "relic.first_pin"
+    max_per_profile: 1
+
+  - id: "milestone_to_scar"
+    when:
+      tags_contain: ["milestone"]
+      memory_category: "relationship_narrative"
+    emit_artifact_type: "scar.soft_strain"
+    portrait_zone: "scar.default"
+    cooldown_hours: 72
+
+  - id: "project_theme_orbit"
+    when:
+      memory_category: "project_task"
+      recurrence_hint: "high"
+    bind_companion_entity: "dreamer.entity.archive_shard"
+    optional: true

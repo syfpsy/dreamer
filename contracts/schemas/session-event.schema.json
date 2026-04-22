@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dreamer.dev/schemas/session-event.schema.json",
+  "title": "SessionEvent",
+  "type": "object",
+  "required": ["id", "kind", "timestamp"],
+  "properties": {
+    "id": { "type": "string" },
+    "kind": {
+      "type": "string",
+      "enum": [
+        "user_message",
+        "assistant_message",
+        "tool_call",
+        "tool_result",
+        "mode_change",
+        "system",
+        "command",
+        "memory_op_applied",
+        "artifact_created"
+      ]
+    },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "payload": { "type": "object", "additionalProperties": true },
+    "correlation_id": { "type": "string" }
+  }
+}

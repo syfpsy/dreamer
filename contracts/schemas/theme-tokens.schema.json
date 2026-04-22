@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dreamer.dev/schemas/theme-tokens.schema.json",
+  "title": "ThemeTokens",
+  "type": "object",
+  "required": ["id"],
+  "properties": {
+    "id": { "type": "string" },
+    "palette": {
+      "type": "object",
+      "required": ["signal", "structural", "accent_rare"],
+      "properties": {
+        "signal": { "type": "string", "description": "Primary alive / focus color" },
+        "structural": { "type": "string", "description": "Dim panels / borders" },
+        "accent_rare": { "type": "string", "description": "Unlock / dream peak" },
+        "background": { "type": "string" },
+        "foreground": { "type": "string" }
+      }
+    },
+    "motion": {
+      "type": "object",
+      "properties": {
+        "micro_cap_per_minute": { "type": "integer", "minimum": 0 },
+        "rare_event_cap_per_hour": { "type": "integer", "minimum": 0 },
+        "ambient_density_max": { "type": "number", "minimum": 0, "maximum": 1 }
+      }
+    },
+    "glyph_family_weights": {
+      "type": "object",
+      "additionalProperties": { "type": "number", "minimum": 0, "maximum": 1 }
+    }
+  }
+}

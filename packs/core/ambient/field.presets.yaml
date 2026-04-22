@@ -1,0 +1,32 @@
+# Ambient field presets — implementation maps to Shell regions; not yet JSON Schema (future ambient-field.schema.json).
+presets:
+  standby:
+    regions:
+      peripheral_field:
+        families: ["soft_signal", "industrial_ghost"]
+        density: 0.18
+        motion: breath_slow
+      portrait_halo:
+        families: ["soft_signal"]
+        density: 0.12
+        motion: orbit_micro
+  listening:
+    regions:
+      peripheral_field:
+        families: ["soft_signal"]
+        density: 0.22
+        motion: breath_sync
+      portrait_halo:
+        families: ["soft_signal", "symbolic"]
+        density: 0.15
+        motion: veil_pulse
+  thinking:
+    regions:
+      peripheral_field:
+        families: ["dense", "industrial_ghost"]
+        density: 0.28
+        motion: pressure_tick
+      portrait_halo:
+        families: ["dense"]
+        density: 0.2
+        motion: core_throb

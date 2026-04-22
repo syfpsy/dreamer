@@ -1,0 +1,18 @@
+# Theme tokens — validate against contracts/schemas/theme-tokens.schema.json
+id: sacred_machine
+palette:
+  signal: "#7EB8C4"
+  structural: "#3A3D42"
+  accent_rare: "#C9A24D"
+  background: "#121418"
+  foreground: "#C8CCD2"
+motion:
+  micro_cap_per_minute: 42
+  rare_event_cap_per_hour: 4
+  ambient_density_max: 0.35
+glyph_family_weights:
+  structural: 0.55
+  soft_signal: 0.25
+  dense_pressure: 0.12
+  decay: 0.05
+  symbolic: 0.03

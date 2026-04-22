@@ -1,0 +1,131 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dreamer.dev/schemas/portrait-pack.schema.json",
+  "title": "PortraitPackManifest",
+  "type": "object",
+  "required": ["id", "version", "dreamer", "slots"],
+  "properties": {
+    "id": { "type": "string" },
+    "version": { "type": "string" },
+    "dreamer": {
+      "type": "object",
+      "required": ["contracts_version"],
+      "properties": {
+        "contracts_version": { "type": "string" }
+      }
+    },
+    "label": { "type": "string" },
+    "slots": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["default_variant"],
+        "properties": {
+          "layer": {
+            "type": "string",
+            "enum": [
+              "silhouette",
+              "identity",
+              "micro_motion",
+              "ambient_noise",
+              "mode_overlay",
+              "symbolic_event"
+            ]
+          },
+          "default_variant": { "type": "string" },
+          "variants": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "properties": {
+                "frames": {
+                  "type": "array",
+                  "items": { "type": "array", "items": { "type": "string" } }
+                },
+                "generator": { "type": "string" },
+                "unlock": { "type": "string" },
+                "palette_key": { "type": "string" }
+              }
+            }
+          },
+          "anchors": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "properties": {
+                "row": { "type": "integer" },
+                "col": { "type": "integer" }
+              }
+            }
+          },
+          "fallback": { "type": "string" },
+          "glyph_family": {
+            "type": "string",
+            "description": "Default semantic family for this slot's cells",
+            "enum": [
+              "structural",
+              "soft_signal",
+              "dense_pressure",
+              "decay",
+              "symbolic",
+              "neutral"
+            ]
+          },
+          "mutation_zones": {
+            "type": "array",
+            "description": "Approved regions for procedural deformation (relative anchors)",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": { "type": "string" },
+                "max_intensity": { "type": "number", "minimum": 0, "maximum": 1 },
+                "allowed_modes": {
+                  "type": "array",
+                  "items": { "type": "string" }
+                }
+              }
+            }
+          },
+          "procedural_behavior_refs": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "Keys into portrait-behavior manifests or pack hooks"
+          }
+        }
+      }
+    },
+    "procedural": {
+      "type": "object",
+      "description": "Pack-level procedural hooks and constraints",
+      "additionalProperties": true,
+      "properties": {
+        "identity_seed_bindings": {
+          "type": "object",
+          "additionalProperties": { "type": "string" }
+        },
+        "mutation_policy": {
+          "type": "string",
+          "enum": ["strict", "normal", "dream_loose"]
+        }
+      }
+    },
+    "palette": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "signal": { "type": "string" },
+          "structural": { "type": "string" }
+        }
+      }
+    },
+    "animation_personality": {
+      "type": "object",
+      "properties": {
+        "breath_rate_hz": { "type": "number" },
+        "eye_flicker_per_minute_max": { "type": "integer" },
+        "glitch_budget_per_hour": { "type": "integer" }
+      }
+    }
+  }
+}

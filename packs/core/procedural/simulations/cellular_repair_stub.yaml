@@ -1,0 +1,16 @@
+# Optional cellular-style spread — slow “healing” or stitching (recovery mode)
+id: "dreamer.sim.cellular_repair_stub"
+dreamer:
+  contracts_version: "0.1.0"
+kind: "cellular"
+applies_to_modes: [recovering]
+regions_allowed:
+  - peripheral_field
+  - portrait_halo
+glyph_family: "soft_signal"
+simulation:
+  rule: "outer_totalistic_stub"
+  generations_per_frame_max: 1
+  birth_threshold: 3
+  decay_probability: 0.02
+notes: "Keep generational rate tiny; recovery should feel stitched, not flashy."

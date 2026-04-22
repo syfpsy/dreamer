@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dreamer.dev/schemas/glyph-registry-bundle.schema.json",
+  "title": "GlyphRegistryBundle",
+  "type": "object",
+  "required": ["id", "dreamer", "tiers"],
+  "properties": {
+    "id": { "type": "string" },
+    "dreamer": {
+      "type": "object",
+      "required": ["contracts_version"],
+      "properties": {
+        "contracts_version": { "type": "string" }
+      }
+    },
+    "tiers": {
+      "type": "object",
+      "description": "Keys: T0_pure_text, T1_rich_unicode, optional T2_hybrid_graphics",
+      "additionalProperties": {
+        "type": "object",
+        "description": "Family id → glyph table",
+        "additionalProperties": {
+          "type": "object",
+          "properties": {
+            "primary": { "type": "array", "items": { "type": "string" } },
+            "alternates": { "type": "array", "items": { "type": "string" } },
+            "fallback": { "type": "string" }
+          }
+        }
+      }
+    }
+  }
+}

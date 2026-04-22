@@ -1,0 +1,17 @@
+# Companion micro-entity — archive shard (aesthetic first; role-ready)
+id: "dreamer.entity.archive_shard"
+dreamer:
+  contracts_version: "0.1.0"
+glyph_family: "symbolic"
+orbit:
+  style: "slow_ellipse"
+  radius_cells: 4
+  period_sec_min: 18
+  period_sec_max: 26
+visual:
+  glyph_primary: "◆"
+  glyph_trail_family: "soft_signal"
+future_role: "archivist"
+motion_personality:
+  seed_binding: "relic_orbit_style"
+notes: "Same entity can later bind to memory index or export events without changing orbit id."

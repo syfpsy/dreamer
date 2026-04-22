@@ -1,0 +1,17 @@
+# Ambient module — soft directional drift (flow-field style)
+id: "dreamer.ambient.drift_soft"
+dreamer:
+  contracts_version: "0.1.0"
+kind: "flow_field"
+regions_allowed:
+  - peripheral_field
+  - empty_field
+density_max:
+  standby: 0.18
+  listening: 0.22
+  thinking: 0.28
+glyph_family: "soft_signal"
+simulation:
+  step: "euler_drift"
+  velocity_max_cells_per_sec: 0.15
+  seed_mix: ["identity", "session", "region"]
